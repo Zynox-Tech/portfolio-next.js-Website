@@ -84,8 +84,8 @@ export default function AIAssistant() {
     }
 
     // 3. Contact & Reach
-    if (q.includes("contact") || q.includes("email") || q.includes("reach") || q.includes("linkedin") || q.includes("github") || q.includes("social") || q.includes("message")) {
-      return "📧 How to Reach Hashim:\n• Direct Email: hashimkhan.webdev@gmail.com\n• LinkedIn: linkedin.com/in/hashim-khan-b9b145240/\n• GitHub: github.com/hashimkhan-webdev\n\nYou can also copy his email instantly in the 'Let's Start' section at the bottom of the page!";
+    if (q.includes("contact") || q.includes("email") || q.includes("reach") || q.includes("linkedin") || q.includes("github") || q.includes("social") || q.includes("message") || q.includes("whatsapp") || q.includes("phone") || q.includes("number")) {
+      return "📧 How to Reach Hashim:\n• Direct Email: hashimkhan.webdev@gmail.com\n• WhatsApp: +923170593433 (wa.me/923170593433)\n• LinkedIn: linkedin.com/in/hashim-khan-b9b145240/\n• GitHub: github.com/hashimkhan-webdev\n\nYou can also copy his email instantly in the 'Let's Start' section at the bottom of the page!";
     }
 
     // 4. Process

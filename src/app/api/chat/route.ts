@@ -8,7 +8,7 @@ export async function POST(req: Request) {
     if (!apiKey || apiKey.trim() === "") {
       // Professional production-ready fallback if no API key is active
       return NextResponse.json({
-        reply: "Hi! I am currently operating in offline mode. Hashim Khan is an elite Full-Stack Software Engineer specializing in MERN & Next.js architectures, and is open for new contract and freelance opportunities!\n\nYou can reach him directly at hashimkhan.webdev@gmail.com, or copy his email instantly in the 'Let's Start' section at the bottom of the page. Feel free to use the quick action buttons below to learn more about his stack, timezone, and development process!"
+        reply: "Hi! I am currently operating in offline mode. Hashim Khan is an elite Full-Stack Software Engineer specializing in MERN & Next.js architectures, and is open for new contract and freelance opportunities!\n\nYou can reach him directly at hashimkhan.webdev@gmail.com, via WhatsApp at +923170593433, or copy his email instantly in the 'Let's Start' section at the bottom of the page. Feel free to use the quick action buttons below to learn more about his stack, timezone, and development process!"
       });
     }
 
@@ -22,7 +22,7 @@ Hashim's details:
 • Stack: Next.js (App Router), React, TypeScript, Node.js, Express, MongoDB, PostgreSQL.
 • Timezone: Islamabad/Karachi (GMT+5), flexible overlap with US/UK/EU.
 • Process: Strategy & Scope -> Design & UX -> Production & Code -> Optimization & Launch.
-• Contact: hashimkhan.webdev@gmail.com, linkedin.com/in/hashim-khan-b9b145240/, github.com/hashimkhan-webdev
+• Contact: hashimkhan.webdev@gmail.com, WhatsApp (+923170593433 or wa.me/923170593433), linkedin.com/in/hashim-khan-b9b145240/, github.com/hashimkhan-webdev
     
 Answer the following user query about Hashim or general questions intelligently:`;
 

@@ -174,6 +174,9 @@ export default function HireMe() {
                   <a href="https://www.linkedin.com/in/hashim-khan-b9b145240/" target="_blank" rel="noopener noreferrer" className="action-button">
                     LinkedIn
                   </a>
+                  <a href="https://wa.me/923170593433" target="_blank" rel="noopener noreferrer" className="action-button">
+                    WhatsApp
+                  </a>
                 </div>
               </div>
             </div>
@@ -464,7 +467,7 @@ export default function HireMe() {
 
         .social-links-row {
           display: grid;
-          grid-template-columns: 1.2fr 1fr 1fr;
+          grid-template-columns: 1.2fr 1fr 1fr 1fr;
           gap: 0.5rem;
         }
 

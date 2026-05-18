@@ -93,6 +93,7 @@ export default function Footer() {
               <ul className="footer-nav-list">
                 <li><a href="https://github.com/hashimkhan-webdev" target="_blank" rel="noopener noreferrer" className="nav-link-item"><span>→</span> GitHub</a></li>
                 <li><a href="https://www.linkedin.com/in/hashim-khan-b9b145240/" target="_blank" rel="noopener noreferrer" className="nav-link-item"><span>→</span> LinkedIn</a></li>
+                <li><a href="https://wa.me/923170593433" target="_blank" rel="noopener noreferrer" className="nav-link-item"><span>→</span> WhatsApp</a></li>
                 <li><a href="mailto:hashimkhan.webdev@gmail.com" className="nav-link-item"><span>→</span> Email Me</a></li>
               </ul>
 
