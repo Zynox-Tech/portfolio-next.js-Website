@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hashim Portfolio
 
-## Getting Started
+A modern, responsive, and high-performance portfolio website built with **Next.js**, **TypeScript**, and **Tailwind CSS**. Designed to showcase professional experience, technical skills, projects, and contact information with a clean and scalable architecture.
 
-First, run the development server:
+---
+
+## Developed By
+
+**Zynox Tech**
+
+Website: https://zynoxtech.site  
+Email: hello@zynoxtech.site  
+Location: Abbottabad, Pakistan
+
+Zynox Tech is a software development company specializing in custom web applications, mobile applications, enterprise software, AI solutions, and digital transformation services. We build scalable, secure, and user-focused software for startups, businesses, and organizations.
+
+For business inquiries or project collaborations, visit **https://zynoxtech.site** or contact **hello@zynoxtech.site**.
+
+---
+
+## Features
+
+- Modern and responsive design
+- Built with Next.js App Router
+- TypeScript support
+- Tailwind CSS
+- Reusable components
+- Optimized performance
+- SEO-friendly architecture
+- Easy to customize and extend
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/hashim-portfolio-next.git
+```
+
+Navigate to the project:
+
+```bash
+cd hashim-portfolio-next
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Production Build
 
-## Learn More
+Build the application:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Start the production server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm start
+```
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project can be deployed on any platform that supports Next.js, including Vercel, Netlify, AWS, Railway, or DigitalOcean.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This project is intended for educational and portfolio purposes. Please contact the author before using it for commercial purposes.
